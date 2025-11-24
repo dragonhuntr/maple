@@ -1,0 +1,16 @@
+{
+  "manifest_version": 3,
+  "name": "Maple",
+  "version": "1.0.0",
+  "description": "Find coupons for the current site using Maple.",
+  "permissions": [
+    "activeTab"
+  ],
+  "host_permissions": [
+    "https://d.joinhoney.com/*"
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": "icon.png"
+  }
+}
